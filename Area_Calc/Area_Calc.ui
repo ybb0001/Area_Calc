@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Area_CalcClass</class>
+ <widget class="QWidget" name="Area_CalcClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>655</width>
+    <height>575</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Area_Calc_250908</string>
+  </property>
+  <widget class="QPushButton" name="pushButton_clear">
+   <property name="geometry">
+    <rect>
+     <x>520</x>
+     <y>530</y>
+     <width>50</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Clear</string>
+   </property>
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>560</y>
+     <width>260</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Powered by songye.guo@samsung.com</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_show_image">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>640</width>
+     <height>480</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ShowImage</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_AI_Area">
+   <property name="geometry">
+    <rect>
+     <x>570</x>
+     <y>500</y>
+     <width>81</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>AI_Area</string>
+   </property>
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QTextBrowser" name="log">
+   <property name="geometry">
+    <rect>
+     <x>299</x>
+     <y>500</y>
+     <width>270</width>
+     <height>60</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="checkBox_ROI">
+   <property name="geometry">
+    <rect>
+     <x>590</x>
+     <y>540</y>
+     <width>41</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ROI</string>
+   </property>
+  </widget>
+  <zorder>log</zorder>
+  <zorder>pushButton_clear</zorder>
+  <zorder>label_2</zorder>
+  <zorder>label_show_image</zorder>
+  <zorder>pushButton_AI_Area</zorder>
+  <zorder>checkBox_ROI</zorder>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources>
+  <include location="Area_Calc.qrc"/>
+ </resources>
+ <connections/>
+</ui>

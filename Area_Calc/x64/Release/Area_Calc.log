@@ -1,0 +1,18 @@
+﻿生成启动时间为 2025/9/8 13:26:50。
+     1>项目“D:\Project\Area_Calc\Area_Calc\Area_Calc.vcxproj”在节点 2 上(Build 个目标)。
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\x86_amd64\CL.exe /c /I.\GeneratedFiles /I. /IC:\Qt\Qt5.7.0\5.7\msvc2015_64\include /I.\GeneratedFiles\Release /IC:\Qt\Qt5.7.0\5.7\msvc2015_64\include\QtCore /IC:\Qt\Qt5.7.0\5.7\msvc2015_64\include\QtGui /IC:\Qt\Qt5.7.0\5.7\msvc2015_64\include\QtWidgets /nologo /W1 /WX- /O2 /D UNICODE /D WIN32 /D WIN64 /D QT_DLL /D QT_NO_DEBUG /D NDEBUG /D QT_CORE_LIB /D QT_GUI_LIB /D QT_WIDGETS_LIB /D _AFXDLL /Gm- /EHsc /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"x64\Release\\" /Fd"x64\Release\vc140.pdb" /Gd /TP /errorReport:prompt Area_Calc.cpp
+         Area_Calc.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\x86_amd64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Project\Area_Calc\x64\Release\\Area_Calc.exe" /NOLOGO /LIBPATH:C:\Qt\Qt5.7.0\5.7\msvc2015_64\lib qtmain.lib Qt5Core.lib Qt5Gui.lib Qt5Widgets.lib opencv_calib3d2413.lib opencv_contrib2413.lib opencv_core2413.lib opencv_features2d2413.lib opencv_flann2413.lib opencv_gpu2413.lib opencv_highgui2413.lib opencv_imgproc2413.lib opencv_legacy2413.lib opencv_ml2413.lib opencv_nonfree2413.lib opencv_objdetect2413.lib opencv_ocl2413.lib opencv_photo2413.lib opencv_stitching2413.lib opencv_superres2413.lib opencv_ts2413.lib opencv_video2413.lib opencv_videostab2413.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\Include\Manifest\dpiaware.manifest" /PDB:"D:\Project\Area_Calc\x64\Release\Area_Calc.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Project\Area_Calc\x64\Release\Area_Calc.lib" /MACHINE:X64 x64\Release\Area_Calc.obj
+         x64\Release\qrc_Area_Calc.obj
+         x64\Release\moc_Area_Calc.obj
+         x64\Release\main.obj
+         x64\Release\MyDL_SemSeg_Multi.obj
+         Area_Calc.vcxproj -> D:\Project\Area_Calc\x64\Release\Area_Calc.exe
+     1>已完成生成项目“D:\Project\Area_Calc\Area_Calc\Area_Calc.vcxproj”(Build 个目标)的操作。
+
+已成功生成。
+
+已用时间 00:00:02.74
